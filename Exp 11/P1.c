@@ -1,3 +1,6 @@
+// Name     : Mohit Mandali
+// Roll No  : IT098
+// Division : F2
 #include <stdio.h>
 
 void swap(int *a1, int *b1) {
