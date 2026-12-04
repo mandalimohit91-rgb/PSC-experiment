@@ -1,3 +1,6 @@
+// Name     : Mohit Mandali
+// Roll No  : IT098
+// Division : F2
 #include <stdio.h>
 
 void appendLastThree(char s1[], char s2[]) {
